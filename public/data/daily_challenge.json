@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "title": "今日裸 K 五連戰",
   "description": "每日自動產生 5 題 K 線方向練習。股票名稱先隱藏，作答後揭曉。",
   "questions": [
     {
       "question_no": 1,
-      "ticker": "AAPL",
+      "ticker": "2301.TW",
       "interval": "1wk",
-      "data_path": "public/data/klines/AAPL_1wk.json",
-      "start_idx": 250,
+      "data_path": "public/data/klines/2301_TW_1wk.json",
+      "start_idx": 159,
       "visible_bars": 240,
       "reveal_bars": 12,
       "threshold_pct": 3.0
     },
     {
       "question_no": 2,
-      "ticker": "2327.TW",
-      "interval": "1mo",
-      "data_path": "public/data/klines/2327_TW_1mo.json",
-      "start_idx": 126,
-      "visible_bars": 180,
-      "reveal_bars": 8,
-      "threshold_pct": 6.0
+      "ticker": "2882.TW",
+      "interval": "1wk",
+      "data_path": "public/data/klines/2882_TW_1wk.json",
+      "start_idx": 203,
+      "visible_bars": 240,
+      "reveal_bars": 12,
+      "threshold_pct": 3.0
     },
     {
       "question_no": 3,
-      "ticker": "3231.TW",
-      "interval": "1d",
-      "data_path": "public/data/klines/3231_TW_1d.json",
-      "start_idx": 509,
+      "ticker": "MSFT",
+      "interval": "1wk",
+      "data_path": "public/data/klines/MSFT_1wk.json",
+      "start_idx": 197,
       "visible_bars": 240,
-      "reveal_bars": 20,
-      "threshold_pct": 1.2
+      "reveal_bars": 12,
+      "threshold_pct": 3.0
     },
     {
       "question_no": 4,
-      "ticker": "2603.TW",
+      "ticker": "2454.TW",
       "interval": "1d",
-      "data_path": "public/data/klines/2603_TW_1d.json",
-      "start_idx": 835,
+      "data_path": "public/data/klines/2454_TW_1d.json",
+      "start_idx": 520,
       "visible_bars": 240,
       "reveal_bars": 20,
       "threshold_pct": 1.2
     },
     {
       "question_no": 5,
-      "ticker": "6505.TW",
-      "interval": "1wk",
-      "data_path": "public/data/klines/6505_TW_1wk.json",
-      "start_idx": 130,
-      "visible_bars": 240,
-      "reveal_bars": 12,
-      "threshold_pct": 3.0
+      "ticker": "8046.TW",
+      "interval": "1mo",
+      "data_path": "public/data/klines/8046_TW_1mo.json",
+      "start_idx": 81,
+      "visible_bars": 180,
+      "reveal_bars": 8,
+      "threshold_pct": 6.0
     }
   ],
-  "updated_at": "2026-12-04T02:00:20.268564+08:00"
+  "updated_at": "2026-12-05T07:06:37.711382+08:00"
 }
