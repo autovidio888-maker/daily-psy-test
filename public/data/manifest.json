@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T16:08:51.855216+08:00",
+  "updated_at": "2026-12-13T14:20:40.615558+08:00",
   "ticker_count": 57,
   "tickers": [
     "0050.TW",
@@ -65,7 +65,7 @@
       "ticker": "0050.TW",
       "interval": "1d",
       "path": "public/data/klines/0050_TW_1d.json",
-      "count": 1212
+      "count": 1213
     },
     {
       "ticker": "0050.TW",
@@ -1067,7 +1067,7 @@
       "ticker": "BTC-USD",
       "interval": "1d",
       "path": "public/data/klines/BTC_USD_1d.json",
-      "count": 1827
+      "count": 1826
     },
     {
       "ticker": "BTC-USD",
