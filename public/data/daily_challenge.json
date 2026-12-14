@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "title": "今日裸 K 五連戰",
   "description": "每日自動產生 5 題 K 線方向練習。股票名稱先隱藏，作答後揭曉。",
   "questions": [
     {
       "question_no": 1,
-      "ticker": "6669.TW",
-      "interval": "1wk",
-      "data_path": "public/data/klines/6669_TW_1wk.json",
-      "start_idx": 115,
+      "ticker": "BTC-USD",
+      "interval": "1d",
+      "data_path": "public/data/klines/BTC_USD_1d.json",
+      "start_idx": 684,
       "visible_bars": 240,
-      "reveal_bars": 12,
-      "threshold_pct": 3.0
+      "reveal_bars": 20,
+      "threshold_pct": 1.2
     },
     {
       "question_no": 2,
-      "ticker": "2059.TW",
+      "ticker": "2360.TW",
       "interval": "1d",
-      "data_path": "public/data/klines/2059_TW_1d.json",
-      "start_idx": 694,
+      "data_path": "public/data/klines/2360_TW_1d.json",
+      "start_idx": 873,
       "visible_bars": 240,
       "reveal_bars": 20,
       "threshold_pct": 1.2
     },
     {
       "question_no": 3,
-      "ticker": "2408.TW",
+      "ticker": "4904.TW",
+      "interval": "1d",
+      "data_path": "public/data/klines/4904_TW_1d.json",
+      "start_idx": 372,
+      "visible_bars": 240,
+      "reveal_bars": 20,
+      "threshold_pct": 1.2
+    },
+    {
+      "question_no": 4,
+      "ticker": "2454.TW",
       "interval": "1mo",
-      "data_path": "public/data/klines/2408_TW_1mo.json",
-      "start_idx": 118,
+      "data_path": "public/data/klines/2454_TW_1mo.json",
+      "start_idx": 102,
       "visible_bars": 180,
       "reveal_bars": 8,
       "threshold_pct": 6.0
     },
     {
-      "question_no": 4,
-      "ticker": "2408.TW",
-      "interval": "1d",
-      "data_path": "public/data/klines/2408_TW_1d.json",
-      "start_idx": 554,
-      "visible_bars": 240,
-      "reveal_bars": 20,
-      "threshold_pct": 1.2
-    },
-    {
       "question_no": 5,
-      "ticker": "2330.TW",
-      "interval": "1d",
-      "data_path": "public/data/klines/2330_TW_1d.json",
-      "start_idx": 339,
-      "visible_bars": 240,
-      "reveal_bars": 20,
-      "threshold_pct": 1.2
+      "ticker": "1303.TW",
+      "interval": "1mo",
+      "data_path": "public/data/klines/1303_TW_1mo.json",
+      "start_idx": 124,
+      "visible_bars": 180,
+      "reveal_bars": 8,
+      "threshold_pct": 6.0
     }
   ],
-  "updated_at": "2026-12-13T14:20:40.616774+08:00"
+  "updated_at": "2026-12-14T14:17:57.395259+08:00"
 }
