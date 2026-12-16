@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "title": "今日裸 K 五連戰",
   "description": "每日自動產生 5 題 K 線方向練習。股票名稱先隱藏，作答後揭曉。",
   "questions": [
     {
       "question_no": 1,
-      "ticker": "2345.TW",
-      "interval": "1wk",
-      "data_path": "public/data/klines/2345_TW_1wk.json",
-      "start_idx": 209,
-      "visible_bars": 240,
-      "reveal_bars": 12,
-      "threshold_pct": 3.0
+      "ticker": "2885.TW",
+      "interval": "1mo",
+      "data_path": "public/data/klines/2885_TW_1mo.json",
+      "start_idx": 119,
+      "visible_bars": 180,
+      "reveal_bars": 8,
+      "threshold_pct": 6.0
     },
     {
       "question_no": 2,
-      "ticker": "NVDA",
+      "ticker": "4904.TW",
       "interval": "1wk",
-      "data_path": "public/data/klines/NVDA_1wk.json",
-      "start_idx": 152,
+      "data_path": "public/data/klines/4904_TW_1wk.json",
+      "start_idx": 270,
       "visible_bars": 240,
       "reveal_bars": 12,
       "threshold_pct": 3.0
     },
     {
       "question_no": 3,
-      "ticker": "2360.TW",
+      "ticker": "QQQ",
       "interval": "1d",
-      "data_path": "public/data/klines/2360_TW_1d.json",
-      "start_idx": 444,
+      "data_path": "public/data/klines/QQQ_1d.json",
+      "start_idx": 82,
       "visible_bars": 240,
       "reveal_bars": 20,
       "threshold_pct": 1.2
     },
     {
       "question_no": 4,
-      "ticker": "2327.TW",
+      "ticker": "2412.TW",
       "interval": "1mo",
-      "data_path": "public/data/klines/2327_TW_1mo.json",
-      "start_idx": 116,
+      "data_path": "public/data/klines/2412_TW_1mo.json",
+      "start_idx": 102,
       "visible_bars": 180,
       "reveal_bars": 8,
       "threshold_pct": 6.0
     },
     {
       "question_no": 5,
-      "ticker": "2882.TW",
-      "interval": "1wk",
-      "data_path": "public/data/klines/2882_TW_1wk.json",
-      "start_idx": 155,
+      "ticker": "2887.TW",
+      "interval": "1d",
+      "data_path": "public/data/klines/2887_TW_1d.json",
+      "start_idx": 739,
       "visible_bars": 240,
-      "reveal_bars": 12,
-      "threshold_pct": 3.0
+      "reveal_bars": 20,
+      "threshold_pct": 1.2
     }
   ],
-  "updated_at": "2026-12-16T15:40:25.141872+08:00"
+  "updated_at": "2026-12-17T06:59:32.755173+08:00"
 }
