@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "title": "今日裸 K 五連戰",
   "description": "每日自動產生 5 題 K 線方向練習。股票名稱先隱藏，作答後揭曉。",
   "questions": [
     {
       "question_no": 1,
-      "ticker": "8046.TW",
-      "interval": "1mo",
-      "data_path": "public/data/klines/8046_TW_1mo.json",
-      "start_idx": 80,
-      "visible_bars": 180,
-      "reveal_bars": 8,
-      "threshold_pct": 6.0
+      "ticker": "2383.TW",
+      "interval": "1d",
+      "data_path": "public/data/klines/2383_TW_1d.json",
+      "start_idx": 669,
+      "visible_bars": 240,
+      "reveal_bars": 20,
+      "threshold_pct": 1.2
     },
     {
       "question_no": 2,
-      "ticker": "MSFT",
+      "ticker": "2454.TW",
       "interval": "1d",
-      "data_path": "public/data/klines/MSFT_1d.json",
-      "start_idx": 176,
+      "data_path": "public/data/klines/2454_TW_1d.json",
+      "start_idx": 182,
       "visible_bars": 240,
       "reveal_bars": 20,
       "threshold_pct": 1.2
     },
     {
       "question_no": 3,
-      "ticker": "2890.TW",
+      "ticker": "2301.TW",
       "interval": "1d",
-      "data_path": "public/data/klines/2890_TW_1d.json",
-      "start_idx": 123,
+      "data_path": "public/data/klines/2301_TW_1d.json",
+      "start_idx": 372,
       "visible_bars": 240,
       "reveal_bars": 20,
       "threshold_pct": 1.2
     },
     {
       "question_no": 4,
-      "ticker": "3665.TW",
-      "interval": "1d",
-      "data_path": "public/data/klines/3665_TW_1d.json",
-      "start_idx": 450,
+      "ticker": "2449.TW",
+      "interval": "1wk",
+      "data_path": "public/data/klines/2449_TW_1wk.json",
+      "start_idx": 97,
       "visible_bars": 240,
-      "reveal_bars": 20,
-      "threshold_pct": 1.2
+      "reveal_bars": 12,
+      "threshold_pct": 3.0
     },
     {
       "question_no": 5,
-      "ticker": "2344.TW",
+      "ticker": "3653.TW",
       "interval": "1wk",
-      "data_path": "public/data/klines/2344_TW_1wk.json",
-      "start_idx": 260,
+      "data_path": "public/data/klines/3653_TW_1wk.json",
+      "start_idx": 189,
       "visible_bars": 240,
       "reveal_bars": 12,
       "threshold_pct": 3.0
     }
   ],
-  "updated_at": "2026-12-20T03:42:10.202377+08:00"
+  "updated_at": "2026-12-21T03:54:37.623125+08:00"
 }
