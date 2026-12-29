@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "title": "今日裸 K 五連戰",
   "description": "每日自動產生 5 題 K 線方向練習。股票名稱先隱藏，作答後揭曉。",
   "questions": [
     {
       "question_no": 1,
-      "ticker": "2884.TW",
-      "interval": "1wk",
-      "data_path": "public/data/klines/2884_TW_1wk.json",
-      "start_idx": 217,
-      "visible_bars": 240,
-      "reveal_bars": 12,
-      "threshold_pct": 3.0
-    },
-    {
-      "question_no": 2,
-      "ticker": "2881.TW",
+      "ticker": "2368.TW",
       "interval": "1mo",
-      "data_path": "public/data/klines/2881_TW_1mo.json",
-      "start_idx": 101,
+      "data_path": "public/data/klines/2368_TW_1mo.json",
+      "start_idx": 87,
       "visible_bars": 180,
       "reveal_bars": 8,
       "threshold_pct": 6.0
     },
     {
-      "question_no": 3,
-      "ticker": "2059.TW",
-      "interval": "1d",
-      "data_path": "public/data/klines/2059_TW_1d.json",
-      "start_idx": 253,
+      "question_no": 2,
+      "ticker": "3665.TW",
+      "interval": "1wk",
+      "data_path": "public/data/klines/3665_TW_1wk.json",
+      "start_idx": 182,
       "visible_bars": 240,
-      "reveal_bars": 20,
-      "threshold_pct": 1.2
+      "reveal_bars": 12,
+      "threshold_pct": 3.0
+    },
+    {
+      "question_no": 3,
+      "ticker": "MSFT",
+      "interval": "1mo",
+      "data_path": "public/data/klines/MSFT_1mo.json",
+      "start_idx": 224,
+      "visible_bars": 180,
+      "reveal_bars": 8,
+      "threshold_pct": 6.0
     },
     {
       "question_no": 4,
-      "ticker": "2880.TW",
-      "interval": "1d",
-      "data_path": "public/data/klines/2880_TW_1d.json",
-      "start_idx": 139,
+      "ticker": "3661.TW",
+      "interval": "1wk",
+      "data_path": "public/data/klines/3661_TW_1wk.json",
+      "start_idx": 112,
       "visible_bars": 240,
-      "reveal_bars": 20,
-      "threshold_pct": 1.2
+      "reveal_bars": 12,
+      "threshold_pct": 3.0
     },
     {
       "question_no": 5,
-      "ticker": "2890.TW",
+      "ticker": "2408.TW",
       "interval": "1d",
-      "data_path": "public/data/klines/2890_TW_1d.json",
-      "start_idx": 903,
+      "data_path": "public/data/klines/2408_TW_1d.json",
+      "start_idx": 88,
       "visible_bars": 240,
       "reveal_bars": 20,
       "threshold_pct": 1.2
     }
   ],
-  "updated_at": "2026-12-28T04:31:32.210286+08:00"
+  "updated_at": "2026-12-29T08:35:13.538159+08:00"
 }
