@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:07:43.157931+08:00",
+  "updated_at": "2026-12-31T07:56:18.368381+08:00",
   "ticker_count": 57,
   "tickers": [
     "0050.TW",
@@ -785,7 +785,7 @@
       "ticker": "7769.TW",
       "interval": "1d",
       "path": "public/data/klines/7769_TW_1d.json",
-      "count": 525
+      "count": 526
     },
     {
       "ticker": "7769.TW",
